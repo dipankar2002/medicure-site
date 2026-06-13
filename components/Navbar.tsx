@@ -25,13 +25,13 @@ export default function Navbar() {
 
           {/* Logo */}
           <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
-            <div className="bg-white rounded-lg p-1.5">
+            <div className="bg-white rounded-lg p-1.5 flex items-center justify-center">
               <Image
                 src="/logo.png"
                 alt="Medicure"
                 width={35}
                 height={35}
-                className="sm:w-[40px] sm:h-[40px]"
+                className="sm:w-[40px] sm:h-[40px] object-contain"
               />
             </div>
 
@@ -41,7 +41,7 @@ export default function Navbar() {
               </h1>
 
               <p className="text-xs text-green-100 hidden sm:block">
-                Healthcare Excellence
+                Pharmacy and Healthcare Service Provider
               </p>
             </div>
           </div>

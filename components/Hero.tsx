@@ -62,23 +62,40 @@ export default function Hero() {
             </p>
 
             <div className="mt-8 sm:mt-10 space-y-3">
-              <div className="flex items-center gap-3">
-                <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                  <Check className="w-4 h-4 text-green-600" />
+              <div className="flex flex-col gap-2">
+                <div className="flex items-center gap-3">
+                  <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-green-600" />
+                  </div>
+                  <span className="text-sm sm:text-base text-gray-700">Genuine & Certified Products</span>
                 </div>
-                <span className="text-sm sm:text-base text-gray-700">Genuine & Certified Products</span>
+
+                <ul className="ml-8 list-disc list-inside space-y-1">
+                  <li className="text-sm sm:text-base text-gray-700">Medicines</li>
+                  <li className="text-sm sm:text-base text-gray-700">Healthcare Products</li>
+                  <li className="text-sm sm:text-base text-gray-700">Surgical Equipment</li>
+                </ul>
               </div>
+
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
                   <Check className="w-4 h-4 text-green-600" />
                 </div>
                 <span className="text-sm sm:text-base text-gray-700">Expert Pharmacist Consultation</span>
               </div>
+
               <div className="flex items-center gap-3">
                 <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
                   <Check className="w-4 h-4 text-green-600" />
                 </div>
                 <span className="text-sm sm:text-base text-gray-700">Fast & Reliable Service</span>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                  <Check className="w-4 h-4 text-green-600" />
+                </div>
+                <span className="text-sm sm:text-base text-gray-700">Doctors Available</span>
               </div>
             </div>
 

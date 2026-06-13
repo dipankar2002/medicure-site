@@ -58,7 +58,7 @@ export default function Contact() {
                                     Email
                                 </h3>
                                 <a href="mailto:info@medicure.com" className="text-gray-600 text-sm break-all hover:text-blue-600 transition-colors">
-                                    info@medicure.com
+                                    deymonodip@gamil.com
                                 </a>
                                 <p className="text-xs text-gray-500 mt-1">We'll respond within 24 hours</p>
                             </div>
@@ -100,7 +100,7 @@ export default function Contact() {
                                     Monday - Sunday
                                 </p>
                                 <p className="text-gray-600 text-sm font-semibold text-green-600">
-                                    8:00 AM - 10:00 PM
+                                    9:30 AM - 10:00 PM
                                 </p>
                             </div>
                         </div>
